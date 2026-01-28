@@ -1,0 +1,3 @@
+id,name,email,email_length,has_company_email
+1,Alice,alice@example.com,17,1
+2,Bob,bob@example.com,15,1
